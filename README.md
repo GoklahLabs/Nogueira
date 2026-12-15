@@ -23,11 +23,15 @@ Gratuito, sem anúncios, sem cadastro e sem internet. O som do microfone é anal
 
 **Corda a corda.** Escolha o instrumento e a afinação e toque uma corda. O afinador reconhece sozinho qual corda soou e mostra o que fazer: **Aperte**, **Afrouxe** ou **Afinado!** Também dá para tocar numa corda da tela e afinar só ela.
 
+**Afinar de ouvido.** Toque no botão de som e numa corda da tela para ouvir a nota dela, com som de violão ou puro. No Cromático, o botão Lá toca o Lá de referência.
+
 **Cromático.** Mostra a nota que está soando e um ponteiro: à esquerda, mais grave; à direita, mais agudo; no meio e em verde, afinado. Para sopros, tem transposição em Si♭, Mi♭ e Fá.
 
 **Afinações brasileiras.** A viola caipira já vem com Cebolão em Ré e em Mi, Rio Abaixo, Rio Acima e Boiadeira. O cavaquinho tem a afinação padrão, a de bandolim e Ré Sol Si Mi. Nas cordas duplas, as duas do par afinam na mesma marcação.
 
-**Do seu jeito.** Tema claro ou escuro, notas em Dó Ré Mi ou em letras, filtro de ruído para lugares barulhentos, precisão ajustável, Lá de referência com atalhos para 432, 440 e 442 Hz, vibração ao afinar e tela sempre acesa.
+**Do seu jeito.** Tema claro ou escuro, notas em Dó Ré Mi ou em letras, filtro de ruído para lugares barulhentos, precisão ajustável, Lá de referência com atalhos para 432, 440 e 442 Hz, vibração ao afinar, tela sempre acesa e afinações favoritas no alto da lista.
+
+**Sabiá Afinado.** No botão Arcade, um jogo em que o sabiá voa pelas notas de uma música. Dá para jogar segurando o dedo, deslizando ou cantando e tocando com o microfone.
 
 ## Instrumentos e afinações
 
@@ -67,7 +71,7 @@ Notas muito graves, como as do baixo e do contrabaixo, ainda não são reconheci
 
 ## Privacidade
 
-O app pede o microfone só para ouvir o instrumento. O som é analisado na hora, no próprio celular, e não é gravado nem enviado. O app não tem conta, anúncios nem rastreamento e guarda só as suas preferências. [Política de privacidade](https://goklahlabs.com.br/nogueira/privacidade/).
+O app pede o microfone só para ouvir o instrumento. O som é analisado na hora, no próprio celular, e não é gravado nem enviado. O app não tem conta, anúncios nem rastreamento e guarda no celular só as suas preferências e os seus recordes. Os lembretes são opcionais e agendados no próprio celular. [Política de privacidade](https://goklahlabs.com.br/nogueira/privacidade/).
 
 ## Problemas e sugestões
 
@@ -87,6 +91,8 @@ O app pede o microfone só para ouvir o instrumento. O som é analisado na hora,
 **Play a string and Afinador Nogueira tells you whether to tighten or loosen it.**
 
 - **String by string** for guitar, the Brazilian viola caipira, cavaquinho, ukulele, mandolin, banjo, violin and viola, with the most used tunings for each. The tuner recognizes which string you played on its own.
+- **Tune by ear:** tap a string on the screen to hear its note. **Favorite tunings** show at the top of the list.
+- **Tuned Sabiá:** in the Arcade, a game where the bird flies through the notes of a song. Hold, slide your finger, or sing and play into the microphone.
 - **Chromatic** mode for any instrument with a steady pitch, with transposition for B♭, E♭ and F instruments.
 - Light or dark theme, note names in letters or in Do Re Mi, noise filter, adjustable accuracy and reference pitch.
 - Free, no ads, no sign-up and no internet. The sound is analyzed on the phone and never recorded or sent. The app follows your phone's language (Portuguese or English).

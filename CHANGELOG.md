@@ -2,6 +2,17 @@
 
 Só o que muda para quem usa. O app é atualizado pela Google Play.
 
+## 2.4.0 (dezembro de 2026)
+
+- **Sabiá Afinado:** jogo novo no botão **Arcade**. O sabiá voa pelas notas de uma música: segure o dedo, deslize ou cante e toque com o microfone. São 14 músicas de domínio público, três níveis, 3 vidas, recordes e estrelas.
+- **Desafiar:** no fim da partida, mande a imagem da sua pontuação para quem quiser.
+- **Lembretes (opcionais):** só se você disser Sim, no máximo 2 por semana. Dá para desligar nas Preferências.
+
+## 2.3.0 (dezembro de 2026)
+
+- **Afinar de ouvido:** no Corda a corda, toque no botão de som e numa corda para ouvir a nota dela, com som de violão ou puro. No Cromático, o botão Lá toca o Lá de referência.
+- **Afinações favoritas:** toque na estrela e a afinação aparece no alto da lista.
+
 ## 2.2.0 (novembro de 2026)
 
 Primeira versão na Google Play.
