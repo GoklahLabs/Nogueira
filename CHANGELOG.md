@@ -2,6 +2,15 @@
 
 Só o que muda para quem usa. O app é atualizado pela Google Play.
 
+## 2.5.1 (dezembro de 2026)
+
+- **Avaliar sem sair do app:** depois de algumas afinações completas, a Google Play pode mostrar o cartão de avaliação dela. Também tem o item **Avaliar na Play Store**, nas Preferências. A nota vai para a Google Play; o Nogueira não recebe nem guarda a sua avaliação.
+
+## 2.5.0 (dezembro de 2026)
+
+- **Aviso de versão nova:** quando sair uma atualização na Google Play, o Nogueira avisa e você atualiza sem sair do app.
+- Os nomes das abas aparecem inteiros mesmo com letra grande.
+
 ## 2.4.0 (dezembro de 2026)
 
 - **Sabiá Afinado:** jogo novo no botão **Arcade**. O sabiá voa pelas notas de uma música: segure o dedo, deslize ou cante e toque com o microfone. São 14 músicas de domínio público, três níveis, 3 vidas, recordes e estrelas.
